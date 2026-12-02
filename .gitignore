@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+# tickets for private repos stay local
+*.local.json
+.idea/
